@@ -17,7 +17,7 @@ The response to warming is described in:
 Please cite one or both of these papers if you use or alter these scripts. 
 
 # Getting started
-## 1. Download the demo and sample intermediate data 
+## 1. Download  
 Go [here](https://github.com/apendergrass/shift-plus-increase-modes-demo) to download the code and the sample data.  You'll need access to Matlab to use it (if you're interested in porting the code to another language, that would be welcome; a port to [NCL](http://www.ncl.ucar.edu/) might be in the works). 
 
 ## 2. Choose your source for input precipitation data 
