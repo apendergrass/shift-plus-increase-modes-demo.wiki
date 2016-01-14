@@ -14,7 +14,7 @@ The response to warming is described in:
   of rain frequency and intensity in response to global warming. 
   Journal of Climate, 27, 8372-8383. doi:10.1175/JCLI-D-14-00183.1.](http://www.atmos.washington.edu/~angie/pendergrasshartmann2014changeswSI.pdf)
 
-Please cite one or both of these papers if you use or alter these scripts. 
+These are the papers to cite about what's in these scripts.  Please cite one or both of them if you manage to publish something using them.  You can also cite them if you don't use the scripts but find the science interesting or useful! 
 
 # Getting started
 ## 1. Download  
