@@ -40,7 +40,7 @@ Either way, you can check your answers by comparing them to `raindistdemodata.ma
 ## 3. Fit the shift and increase modes of change 
 Once you have two distributions of rain, you can fit the shift+increase modes to them using `makeshiftincplots.m`. This function also displays the change in the distribution and the fits.  
 
-In case you haven't managed to find any rain data or get `makeraindist.m` to work, you can you the distributions saved in `raindistdemodata.mat`. 
+In case you haven't managed to find any rain data or get `makeraindist.m` to work, you can use the distributions saved in `raindistdemodata.mat`. 
 
 # Adapting the code for your purposes
 Within the two main functions `makeraindist.m` and `makeshiftincplots.m`, I did my best to document the code and structure it so that you might be able to see what's going on.  Hopefully this will help you adapt it for your purposes.  
